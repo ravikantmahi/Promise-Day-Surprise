@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Promise to You</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Dancing+Script:wght@700&family=Sacramento&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-900 h-screen w-screen overflow-hidden flex flex-col items-center justify-end font-poppins cursor-none">
+
+    <div class="absolute inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1518066000714-58c45f1a2c0a?q=80&w=2070&auto=format&fit=crop" 
+             class="w-full h-full object-cover opacity-30 blur-sm" alt="Background">
+        <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-black/60"></div>
+    </div>
+
+    <div class="relative z-10 w-full max-w-5xl h-full flex items-end justify-between px-4 md:px-20 pb-32">
+        
+        <div id="boy-char" class="relative w-[150px] md:w-[280px] h-[250px] md:h-[450px] transform translate-y-10 opacity-0 transition-all duration-1000">
+            <img src="https://img.freepik.com/premium-photo/cute-anime-boy-wallpaper_776894-110569.jpg?semt=ais_wordcount_boost&w=740&q=80" 
+                 class="w-full h-full object-cover rounded-3xl border-4 border-blue-400/30 shadow-[0_0_30px_rgba(96,165,250,0.3)] mask-image-b" 
+                 alt="Ravikant">
+            <div class="absolute -bottom-4 left-1/2 transform -translate-x-1/2 bg-blue-900/80 px-4 py-1 rounded-full text-blue-200 text-sm border border-blue-500/30">
+                Ravikant
+            </div>
+        </div>
+
+        <div id="girl-char" class="relative w-[150px] md:w-[280px] h-[250px] md:h-[450px] transform translate-y-10 opacity-0 transition-all duration-1000">
+            <img src="https://photosee.org/wp-content/uploads/2024/12/attitude-cartoon-girl-dp_1.jpg" 
+                 class="w-full h-full object-cover object-top rounded-3xl border-4 border-pink-400/30 shadow-[0_0_30px_rgba(244,114,182,0.3)] " 
+                 alt="Sweetie">
+             <div class="absolute -bottom-4 left-1/2 transform -translate-x-1/2 bg-pink-900/80 px-4 py-1 rounded-full text-pink-200 text-sm border border-pink-500/30">
+                My Sweetie
+            </div>
+        </div>
+    </div>
+
+    <div class="fixed bottom-0 left-0 w-full z-20 p-4 md:p-8">
+        <div class="max-w-4xl mx-auto bg-black/80 backdrop-blur-md border border-white/20 rounded-2xl p-6 md:p-8 shadow-2xl relative cursor-pointer" 
+             onclick="nextStory()" id="dialogue-box">
+            
+            <div id="speaker-name" class="absolute -top-4 left-8 bg-pink-600 text-white px-6 py-1 rounded-full text-sm font-bold uppercase tracking-widest shadow-lg">
+                Ravikant
+            </div>
+
+            <p id="typewriter-text" class="text-gray-100 text-lg md:text-xl leading-relaxed min-h-[80px]">
+                </p>
+            
+            <div class="absolute bottom-4 right-6 text-pink-500 animate-bounce text-2xl">▼</div>
+        </div>
+    </div>
+
+    <div id="final-screen" class="fixed inset-0 bg-black z-50 hidden flex flex-col items-center justify-center p-6 text-center">
+        <h1 class="text-6xl md:text-8xl font-sacramento text-pink-600 mb-6 drop-shadow-lg opacity-0" id="final-title">I Promise</h1>
+        <p class="text-white text-xl md:text-3xl max-w-3xl leading-relaxed opacity-0 transform translate-y-10" id="final-quote">
+            "No matter how tough the times get, even if no one else is there, I will always stand by you. I’ll support you forever—just let me know when you need me."
+        </p>
+        <div class="mt-8 text-pink-400 text-lg opacity-0" id="final-sign">- Yours, Ravikant</div>
+        
+        <button onclick="location.href='index.html'" class="mt-12 opacity-0 glass-btn px-8 py-3 rounded-full text-white" id="restart-btn">
+            Forever & Always 🌹
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Start story logic specifically for this page
+        if(typeof initStory === "function") {
+            initStory();
+        }
+    </script>
+</body>
+</html>
