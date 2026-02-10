@@ -49,5 +49,7 @@ An interactive, animated, and fully responsive website created specifically for 
 ---
 
 <p align="center">
-Made with Love 💕 and a little bit of nostalgia by Ravi Kant
-</p>
+📜 License
+This project is open-source. Feel free to use it to impress your Sweetie! 
+<br/>
+Made with ❤️ by Ravikant</p>
